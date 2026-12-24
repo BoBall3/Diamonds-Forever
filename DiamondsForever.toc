@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: |cFF60A5FADiamonds Forever|r
+## Notes: Personal raid consumes checklist, multi-character sync, Quick Buy AH & Quick Craft companion.
+## Author: Gillihan
+## Version: 2.0.0
+## IconTexture: Interface\AddOns\DiamondsForever\DiamondsForever-logo-v9
+## Category: Auctions & Crafting
+## SavedVariables: ConsumesPersonalDB
+
+Data.lua
+Core.lua
+UI.lua
